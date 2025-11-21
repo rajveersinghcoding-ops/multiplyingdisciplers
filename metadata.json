@@ -1,0 +1,5 @@
+{
+  "name": "Multiplying Disciplers",
+  "description": "A Moodle-based LMS application for disciple training featuring course management, video modules, and session tracking.",
+  "requestFramePermissions": []
+}
